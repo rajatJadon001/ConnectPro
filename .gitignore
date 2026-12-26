@@ -1,0 +1,45 @@
+
+# ==============================
+# Sensitive configuration files
+# ==============================
+config.php
+email_config.php
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Logs
+# ==============================
+*.log
+verification_emails.log
+
+# ==============================
+# Dependencies
+# ==============================
+vendor/
+
+# ==============================
+# Debugging and testing files
+# ==============================
+check_db.php
+debug-email-test.php
+debug-reset.php
+direct-email-test.php
+direct-email-test2.php
+extract.php
+quick-test-email.php
+run_fix.php
+send-test-email.php
+test-email-fix.php
+test-email-from-config.php
+test-email.php
+test_db.php
+
+# ==============================
+# IDE and operating system
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
